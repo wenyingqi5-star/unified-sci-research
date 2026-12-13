@@ -1,0 +1,4 @@
+id,role,source,entity,sha256
+d1,dev,demo,e1,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+e1,eval,demo,e2,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+pilot,exclude,demo,,

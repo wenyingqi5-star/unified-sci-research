@@ -1,0 +1,7 @@
+series,metric,possible,conditional
+S1,AP,1,0.5
+S2,AP,0,0
+S3,AP,0,0
+S1,AUROC,0,0
+S2,AUROC,0,0
+S3,AUROC,0,0

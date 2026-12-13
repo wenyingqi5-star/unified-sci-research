@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "H1",
+      "claim": "Express the common positive count times the AP difference as a polynomial.",
+      "axes": {
+        "input": "Complete rankings over the same items without ties.",
+        "output": "A quadratic expression for the AP numerator difference."
+      },
+      "test": "Enumerate three variable labels and test the mixed difference.",
+      "comparisons": [
+        {
+          "source": "R1",
+          "locator": "PDF p. 2, Eq. (2)",
+          "cells": {
+            "input": {
+              "relation": "same",
+              "basis": "Both rankings share document relevance indicators."
+            },
+            "output": {
+              "relation": "same",
+              "basis": "Multiplying Eq. (2) by the common number of relevant items gives this polynomial."
+            }
+          },
+          "check": "Match every rank coefficient with the reference expression before treating the representation as new."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "claim": "Return a shortest contiguous endpoint-edit witness with score ties.",
+      "axes": {
+        "input": "Equal-score groups retained atomically.",
+        "output": "The size and position of a minimum one-sided edit."
+      },
+      "test": "Try a five-point signal with tied scores and compare the first reversal.",
+      "comparisons": [
+        {
+          "source": "R1",
+          "locator": "PDF p. 2, Eq. (2)",
+          "cells": {
+            "input": {
+              "relation": "different",
+              "basis": "The displayed rank coefficient uses a rank for each item."
+            },
+            "output": {
+              "relation": "different",
+              "basis": "The displayed expression supplies the gap without computing an edit witness."
+            }
+          },
+          "check": "Ask whether a grouped coefficient and path minimization follow by a direct reduction."
+        }
+      ]
+    }
+  ],
+  "ledger": {
+    "path": "evidence.json",
+    "sha256": "c258d8b6972cc50e91b9cabe54d60f220cd77eb73f1f9348411b35981675498a"
+  }
+}

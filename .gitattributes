@@ -1,0 +1,4 @@
+* text=auto eol=lf
+references/sources/** -text
+notices/** -text
+examples/** -text

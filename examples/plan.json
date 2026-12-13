@@ -1,0 +1,14 @@
+{
+  "version": "demo-1",
+  "primary_metric": "AUROC",
+  "denominator": "each series × fixed pair, original ties shown separately",
+  "weighting": "series equal",
+  "models": "fixed score columns A and B",
+  "edits": "one original interior endpoint, length >=2, radius 2",
+  "comparison": "all integer moves vs endpoint only",
+  "stopping_rule": "finish all legal edits within radius 2",
+  "data_version": "synthetic examples v1",
+  "grouping": "global entity IDs",
+  "isolation": "entity",
+  "embargo": 0
+}

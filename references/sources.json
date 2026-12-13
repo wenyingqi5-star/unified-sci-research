@@ -1,0 +1,628 @@
+{
+  "02": {
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "archive_sha256": "7739685b40db6062093dfecb2ee2babb05a788258db5bca976ae41e85b53f894",
+    "files": {
+      "references/sources/02/LICENSE.txt": {
+        "source": "LICENSE.md",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      "references/sources/02/aeon/guide.txt": {
+        "source": "skills/aeon/SKILL.md",
+        "sha256": "e1d25cbe0ba5f849299e9e02bd339773bb41529dcece5a6ee68bb080855b97a6"
+      },
+      "references/sources/02/aeon/anomaly_detection.txt": {
+        "source": "skills/aeon/references/anomaly_detection.md",
+        "sha256": "3ed8bde3b5d6d019fca2ea6e0ab1dd861a50cf5669deb9b4cbd185d0e21fe2fa"
+      },
+      "references/sources/02/aeon/classification.txt": {
+        "source": "skills/aeon/references/classification.md",
+        "sha256": "86d7c93615f8545f1f36055a83ff885ebf56018c3a12aba96fa05dbd057e2b0c"
+      },
+      "references/sources/02/aeon/clustering.txt": {
+        "source": "skills/aeon/references/clustering.md",
+        "sha256": "a230dfb23d422d0b8049a33e2dbe63bb961caa0280fa03af36539868de57c550"
+      },
+      "references/sources/02/aeon/datasets_benchmarking.txt": {
+        "source": "skills/aeon/references/datasets_benchmarking.md",
+        "sha256": "940899664713b7aeccc70d478db85677102d65ad036c0714e63a0a65db138936"
+      },
+      "references/sources/02/aeon/distances.txt": {
+        "source": "skills/aeon/references/distances.md",
+        "sha256": "094c4c83e372ba1fb8a54c8d21091093214170607e20963b6a4e01643f343746"
+      },
+      "references/sources/02/aeon/forecasting.txt": {
+        "source": "skills/aeon/references/forecasting.md",
+        "sha256": "101b9408a2fc96d3e079144823ea4b2fac87ac30dba38f974c73d2b0a3dd6f98"
+      },
+      "references/sources/02/aeon/networks.txt": {
+        "source": "skills/aeon/references/networks.md",
+        "sha256": "e81dabf878d315b246ebc045e41e9d3507cd0d346e2bfffcebc8a42ac4af32b3"
+      },
+      "references/sources/02/aeon/regression.txt": {
+        "source": "skills/aeon/references/regression.md",
+        "sha256": "bd2d1b2bfd6189fddb0f878f5cf9477a55b8c9787a273c9a7f652c4d000f4d3a"
+      },
+      "references/sources/02/aeon/segmentation.txt": {
+        "source": "skills/aeon/references/segmentation.md",
+        "sha256": "4fbb3b7547d9782038da36e74d82e113fc270ebeed93f8537d66396c6f3a0acf"
+      },
+      "references/sources/02/aeon/similarity_search.txt": {
+        "source": "skills/aeon/references/similarity_search.md",
+        "sha256": "2fa8e05e2839a8302ee0c46f673454bd325bf3f86ddfc11da401fcf29f60c1d1"
+      },
+      "references/sources/02/aeon/transformations.txt": {
+        "source": "skills/aeon/references/transformations.md",
+        "sha256": "a8989df3b45abed8f7d6485fcda13ec461dfa47864e4b946ac82b747e2463d1b"
+      },
+      "references/sources/02/scikit-learn/guide.txt": {
+        "source": "skills/scikit-learn/SKILL.md",
+        "sha256": "a1765797d072ab40094522abe68fb04505d0881f66b7dfceeb8582422dbe488d"
+      },
+      "references/sources/02/scikit-learn/common_workflows.txt": {
+        "source": "skills/scikit-learn/references/common_workflows.md",
+        "sha256": "dfe19c80358acb5f418a21cea4de3b7e83733481441f3c76d0a2ead4420261de"
+      },
+      "references/sources/02/scikit-learn/core_capabilities.txt": {
+        "source": "skills/scikit-learn/references/core_capabilities.md",
+        "sha256": "c869d9c207fcfc345207d397021a289f3820492ddf0fcd0b3a56a336bd0e1453"
+      },
+      "references/sources/02/scikit-learn/model_evaluation.txt": {
+        "source": "skills/scikit-learn/references/model_evaluation.md",
+        "sha256": "e6f581c0ce2abffaac2f0bafc1a7bfbe86ec18f8969c6e9b91cc732a12a5fea5"
+      },
+      "references/sources/02/scikit-learn/pipelines_and_composition.txt": {
+        "source": "skills/scikit-learn/references/pipelines_and_composition.md",
+        "sha256": "a1810cd67dc9141d962fa1972e11b06be6bd437213e10a563e5ec4256fb274a9"
+      },
+      "references/sources/02/scikit-learn/preprocessing.txt": {
+        "source": "skills/scikit-learn/references/preprocessing.md",
+        "sha256": "098506f0ca83e57d0c7cccd166164d025552ad7310b79d1010f5ff34e1cc4818"
+      },
+      "references/sources/02/scikit-learn/quick_reference.txt": {
+        "source": "skills/scikit-learn/references/quick_reference.md",
+        "sha256": "5401b75fdaa10bf393b024f3c559631011c7be233d2313da37a3f27d7389659a"
+      },
+      "references/sources/02/scikit-learn/supervised_learning.txt": {
+        "source": "skills/scikit-learn/references/supervised_learning.md",
+        "sha256": "d4e5911d175c3a349dd42e33c984b05cdafce230f264b6774996d0eeef36608a"
+      },
+      "references/sources/02/scikit-learn/unsupervised_learning.txt": {
+        "source": "skills/scikit-learn/references/unsupervised_learning.md",
+        "sha256": "cb476ef499fe35ee2c0416fdc31abad42384ac0110f6d3932901e99b039ae1b1"
+      },
+      "references/sources/02/statistical-analysis/guide.txt": {
+        "source": "skills/statistical-analysis/SKILL.md",
+        "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+      },
+      "references/sources/02/statistical-analysis/assumptions_and_diagnostics.txt": {
+        "source": "skills/statistical-analysis/references/assumptions_and_diagnostics.md",
+        "sha256": "6e1ebc110c092845b93e5c6d28f38c8a990780105ba1865f0bd47c007620b073"
+      },
+      "references/sources/02/statistical-analysis/bayesian_statistics.txt": {
+        "source": "skills/statistical-analysis/references/bayesian_statistics.md",
+        "sha256": "34d62e1b20dd82a11497be40e07c93e4fdb555d56e4944e200f881c1b7629cbf"
+      },
+      "references/sources/02/statistical-analysis/effect_sizes_and_power.txt": {
+        "source": "skills/statistical-analysis/references/effect_sizes_and_power.md",
+        "sha256": "5e1321c9058b2931a1bd2a753c7a8f4295f58274412d62e99a34eabd478e42b2"
+      },
+      "references/sources/02/statistical-analysis/reporting_standards.txt": {
+        "source": "skills/statistical-analysis/references/reporting_standards.md",
+        "sha256": "0a30a1bec63231c94c9c285977acaa4218c50a34c8385857d18f62c61ac817b7"
+      },
+      "references/sources/02/statistical-analysis/test_selection_guide.txt": {
+        "source": "skills/statistical-analysis/references/test_selection_guide.md",
+        "sha256": "e72e00b6ebe9450e5e84849503db223c4908a8d9a68c3b87cf0ab8ec3254fe83"
+      },
+      "references/sources/02/experimental-design/guide.txt": {
+        "source": "skills/experimental-design/SKILL.md",
+        "sha256": "db2de0f3d29b7729776a91e923c9c83801298f5ad8e88fe44570045fbefcc248"
+      },
+      "references/sources/02/experimental-design/design_types.txt": {
+        "source": "skills/experimental-design/references/design_types.md",
+        "sha256": "1f36f14160bc9895773a2922402869202866410c9130f2b32c5a54e5f5a6e71b"
+      },
+      "references/sources/02/experimental-design/factorial_and_doe.txt": {
+        "source": "skills/experimental-design/references/factorial_and_doe.md",
+        "sha256": "a59fa2279c439c096a66955b4923ad68c00d6046570665e6f6d36e807fa1de63"
+      },
+      "references/sources/02/experimental-design/randomization_and_blocking.txt": {
+        "source": "skills/experimental-design/references/randomization_and_blocking.md",
+        "sha256": "fabcfae913397fb8c3018b959b67ddf8fe47322b40cbf4155d898fa11738e9ae"
+      },
+      "references/sources/02/experimental-design/sequential_and_adaptive.txt": {
+        "source": "skills/experimental-design/references/sequential_and_adaptive.md",
+        "sha256": "83085e2cde0942de23670d3aabb30768fb576a6aa99c2e4ac6f7790b00977051"
+      }
+    },
+    "license": "LICENSE.md",
+    "entries": {
+      "aeon": "skills/aeon/SKILL.md",
+      "scikit-learn": "skills/scikit-learn/SKILL.md",
+      "statistical-analysis": "skills/statistical-analysis/SKILL.md",
+      "experimental-design": "skills/experimental-design/SKILL.md"
+    },
+    "signals": {
+      "external": 26,
+      "commands": 7
+    }
+  },
+  "03": {
+    "repository": "Yuan1z0825/nature-skills",
+    "commit": "16c929d45e0f173009e6dc56c79e15058ce98060",
+    "archive_sha256": "cdf0075ab34a643103f0765793dd1a03a5fa002e820831c4cdf8c9bbaeefe012",
+    "files": {
+      "references/sources/03/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "references/sources/03/nature-figure/guide.txt": {
+        "source": "skills/nature-figure/SKILL.md",
+        "sha256": "5aefe708a2531c5ddaa8ee74d5155d747e96c0f21a33143d38316b7c5c88ffc4"
+      },
+      "references/sources/03/nature-figure/ai-graphical-abstract-workflow.txt": {
+        "source": "skills/nature-figure/references/ai-graphical-abstract-workflow.md",
+        "sha256": "258c59085ef3eaf28dcda8bf00bab5d3235f0736be1af652911de1af8aa14c4f"
+      },
+      "references/sources/03/nature-figure/api.txt": {
+        "source": "skills/nature-figure/references/api.md",
+        "sha256": "1ec51840fdc45017735511b1275cada5e09f5d3e7dc44f35b2d8ba052809a4bc"
+      },
+      "references/sources/03/nature-figure/asset-adaptation.txt": {
+        "source": "skills/nature-figure/references/asset-adaptation.md",
+        "sha256": "64c4f788962d73beba1bbd919255dffe620de3090579e7ec811e88e557ac4c3d"
+      },
+      "references/sources/03/nature-figure/backend-selection.txt": {
+        "source": "skills/nature-figure/references/backend-selection.md",
+        "sha256": "9ff023b8103da861f2c6e4b8b244a0003120d180ab4fb004c346af5a12343dca"
+      },
+      "references/sources/03/nature-figure/chart-types.txt": {
+        "source": "skills/nature-figure/references/chart-types.md",
+        "sha256": "68008a60e0285e840a34973db5f945e88051280ac4dcad8a7eb97882c5384dfa"
+      },
+      "references/sources/03/nature-figure/common-patterns.txt": {
+        "source": "skills/nature-figure/references/common-patterns.md",
+        "sha256": "5f176c70bb846744374a27a342d03761ff9c0a0c7844f87867add3a66c448581"
+      },
+      "references/sources/03/nature-figure/demos.txt": {
+        "source": "skills/nature-figure/references/demos.md",
+        "sha256": "dc34ab2d1600265f7e03af51afa0d4bda7b235f4cf3d2f73ac791dca8c605cec"
+      },
+      "references/sources/03/nature-figure/design-theory.txt": {
+        "source": "skills/nature-figure/references/design-theory.md",
+        "sha256": "e8b31da9dec01f552acca6aeffbd06c8dbf53e737d7138075d1f97619c43a47e"
+      },
+      "references/sources/03/nature-figure/figure-contract.txt": {
+        "source": "skills/nature-figure/references/figure-contract.md",
+        "sha256": "db08b51fb080c5fe37f61140a1b7fd31247f90810f3a80cdcf58429a699879df"
+      },
+      "references/sources/03/nature-figure/figure-legend-conventions.txt": {
+        "source": "skills/nature-figure/references/figure-legend-conventions.md",
+        "sha256": "7d00fc1839d5b152b289c8d892e723549be06c38ea75761763108a5ac34303fd"
+      },
+      "references/sources/03/nature-figure/multipanel-evidence-architecture.txt": {
+        "source": "skills/nature-figure/references/multipanel-evidence-architecture.md",
+        "sha256": "79ca617cc05088d6fcfb065140d0ee036eb849738bb79306964eb9aa3a4ed274"
+      },
+      "references/sources/03/nature-figure/nature-2026-observations.txt": {
+        "source": "skills/nature-figure/references/nature-2026-observations.md",
+        "sha256": "1af8250733da77f1d82cc370e2e8d61266352517b1d1ab82ed6c834de8c98272"
+      },
+      "references/sources/03/nature-figure/nature-article-requirements.txt": {
+        "source": "skills/nature-figure/references/nature-article-requirements.md",
+        "sha256": "d59ebd80a99b2a91d9b0861529044f6242e1430b37fa4d7c73935a40a6a6be33"
+      },
+      "references/sources/03/nature-figure/openrouter-image-generation.txt": {
+        "source": "skills/nature-figure/references/openrouter-image-generation.md",
+        "sha256": "52a26512c9eabd040c95c5c97f6fba9b110cd4be5b41d667d372c489d11526c6"
+      },
+      "references/sources/03/nature-figure/qa-contract.txt": {
+        "source": "skills/nature-figure/references/qa-contract.md",
+        "sha256": "4f31375cdb614d74eddb8aa7691c0bdfc8a8f20defcca27ce4a36192308748a8"
+      },
+      "references/sources/03/nature-figure/r-template-index.txt": {
+        "source": "skills/nature-figure/references/r-template-index.md",
+        "sha256": "0ebbbd4171896b61639d7969a010401d0aa257bafb99783026a1ba32c91ce19e"
+      },
+      "references/sources/03/nature-figure/r-workflow.txt": {
+        "source": "skills/nature-figure/references/r-workflow.md",
+        "sha256": "99af2cf2d9b715ce009b5fe01034f7d22998276baae1324027b66de5b6e326d4"
+      },
+      "references/sources/03/nature-figure/template-catalog.txt": {
+        "source": "skills/nature-figure/references/template-catalog.md",
+        "sha256": "f3dfe03d7ad6d004d17cb1f576e39020f55d1aa6d26f115a3be9ce6279e7d244"
+      },
+      "references/sources/03/nature-figure/tutorials.txt": {
+        "source": "skills/nature-figure/references/tutorials.md",
+        "sha256": "0fbd92cedc8da312ec4b8655127d61ce2ba68f218b70a346d6716977ab4861d6"
+      },
+      "references/sources/03/nature-figure/vector-schematic-style-rules.txt": {
+        "source": "skills/nature-figure/references/vector-schematic-style-rules.md",
+        "sha256": "fa96f0452b67deded2ce0437dc6bde7bedeae9dd438f18e22525d61953b32ee5"
+      },
+      "references/sources/03/nature-figure/vector-schematic-workflow.txt": {
+        "source": "skills/nature-figure/references/vector-schematic-workflow.md",
+        "sha256": "9f96fa703bbe29581e50ddac9756900553b5617f46b4a0b31e8978278fffa329"
+      },
+      "references/sources/03/nature-polishing/guide.txt": {
+        "source": "skills/nature-polishing/SKILL.md",
+        "sha256": "9391b2a2487306cf2ed560377d4bc10c339fd2c220a79db278cb7f9d31e79023"
+      },
+      "references/sources/03/nature-polishing/latex-layout.txt": {
+        "source": "skills/nature-polishing/references/latex-layout.md",
+        "sha256": "9cdb4a2f69e1314a5a401bd1e90d880287940211a48b07e4eb0c62c3c9dd28a9"
+      },
+      "references/sources/03/nature-polishing/nat-comms-2025-diction.txt": {
+        "source": "skills/nature-polishing/references/nat-comms-2025-diction.md",
+        "sha256": "eda03a75aa51e735d0343346543f6043544bc626c8520ce137783b4c81625598"
+      },
+      "references/sources/03/nature-polishing/phrasebank-playbook.txt": {
+        "source": "skills/nature-polishing/references/phrasebank-playbook.md",
+        "sha256": "759e97c35051bc754f50a763c9cc8004b2fad8af72d8cf71970842ef5eea4ab7"
+      },
+      "references/sources/03/nature-polishing/published-article-patterns.txt": {
+        "source": "skills/nature-polishing/references/published-article-patterns.md",
+        "sha256": "61aed79c2180e688079b175e81c751149f0dac6d3876300776ed2e6eb15e02c8"
+      },
+      "references/sources/03/nature-polishing/section-moves.txt": {
+        "source": "skills/nature-polishing/references/section-moves.md",
+        "sha256": "462b51c5ade4b64044c426db68b5b38e9367d311f7dc499d2736ef55901ae162"
+      },
+      "references/sources/03/nature-polishing/style-guardrails.txt": {
+        "source": "skills/nature-polishing/references/style-guardrails.md",
+        "sha256": "f909c7adfc46b96c1b8a80fb8da86bee5786d2eda13062ba4dc3dbeb38bbc509"
+      },
+      "references/sources/03/nature-polishing/writing-strategy.txt": {
+        "source": "skills/nature-polishing/references/writing-strategy.md",
+        "sha256": "61aed23835260560e43e54438c9cd2d4dd3dd69921d9ad2bada0494b4777d10d"
+      },
+      "references/sources/03/nature-experiment-log/guide.txt": {
+        "source": "skills/nature-experiment-log/SKILL.md",
+        "sha256": "1f7fffcbc950d4f60fcb5ad9f2aabe82246ebbd83bf29621a0e90c9ff4ec4b8b"
+      },
+      "references/sources/03/nature-experiment-log/example-electrochemical.txt": {
+        "source": "skills/nature-experiment-log/references/example-electrochemical.md",
+        "sha256": "c8773a58c47ba105c085ea49cdb9f0c2f8ed5bd3c4940ca8a2e091bbf7123ef0"
+      },
+      "references/sources/03/nature-experiment-log/example-log.txt": {
+        "source": "skills/nature-experiment-log/references/example-log.md",
+        "sha256": "a8e40fd3af1c1b90de477fec9e16a2a97944022376eb99d9d788091cef4c0b2d"
+      },
+      "references/sources/03/nature-experiment-log/example-thermal-stability.txt": {
+        "source": "skills/nature-experiment-log/references/example-thermal-stability.md",
+        "sha256": "af6b0749206380e4c024b674e2c3bb1612adb2c553098ce24db05ee1f4795c85"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "nature-figure": "skills/nature-figure/SKILL.md",
+      "nature-polishing": "skills/nature-polishing/SKILL.md",
+      "nature-experiment-log": "skills/nature-experiment-log/SKILL.md"
+    },
+    "signals": {
+      "external": 8,
+      "credentials": 1,
+      "commands": 1
+    }
+  },
+  "04": {
+    "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "commit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+    "archive_sha256": "13752ddb4dd9935ca80cc0f2fd59e0153084076564ea27ce17c7baea1bee9013",
+    "files": {
+      "references/sources/04/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "e30cf5dd5f49b4f9b656590e23d782b4756c924a9f0ff0162b3e7b5d87006bf5"
+      },
+      "references/sources/04/research-lit/guide.txt": {
+        "source": "skills/skills-codex/research-lit/SKILL.md",
+        "sha256": "c52377274f21a879bc6cd8ca0aaa19cb4a07e7b2cb09e3c001b6d939203b660c"
+      },
+      "references/sources/04/novelty-check/guide.txt": {
+        "source": "skills/skills-codex/novelty-check/SKILL.md",
+        "sha256": "65e1684942c2de5f9791f6e2b1025b320a8a4d7b41032a1991b73bb91719082f"
+      },
+      "references/sources/04/experiment-plan/guide.txt": {
+        "source": "skills/skills-codex/experiment-plan/SKILL.md",
+        "sha256": "61812df053fd8717cccb248fcabec3863f930eaedba03463bc059294dcc3863a"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "research-lit": "skills/skills-codex/research-lit/SKILL.md",
+      "novelty-check": "skills/skills-codex/novelty-check/SKILL.md",
+      "experiment-plan": "skills/skills-codex/experiment-plan/SKILL.md"
+    },
+    "signals": {
+      "external": 1,
+      "credentials": 1,
+      "delegation": 2
+    }
+  },
+  "05": {
+    "repository": "Imbad0202/academic-research-skills-codex",
+    "commit": "d300ddcccb3d0de6ea76c27b41b1c3da775e3d4b",
+    "archive_sha256": "df4ce585589274b1a3de5a487de1dbd6c90e6a184d531782ba4b64ee13465a72",
+    "files": {
+      "references/sources/05/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "b3848009d12a173f549ef98d9ee486e64459e8eb5d9f895bff53782b4aa86d7c"
+      },
+      "references/sources/05/academic-research-suite/guide.txt": {
+        "source": "skills/academic-research-suite/SKILL.md",
+        "sha256": "6cd35876cf110cfe36bdcba67250b52951147afceee226617685780d7553e48e"
+      },
+      "references/sources/05/academic-research-suite/plan_mode_protocol.txt": {
+        "source": "skills/academic-research-suite/ars/academic-paper/references/plan_mode_protocol.md",
+        "sha256": "1523e6f4e1a89a731f27af9f697f436f786a92a96c9b22757e434fb63d4f285a"
+      },
+      "references/sources/05/academic-research-suite/disclosure_mode_protocol.txt": {
+        "source": "skills/academic-research-suite/ars/academic-paper/references/disclosure_mode_protocol.md",
+        "sha256": "0ea4bb57c5702ab660a1ae823d1f057419b945688df12e3356653b6dba0b138f"
+      },
+      "references/sources/05/academic-research-suite/code_experiment_plan.txt": {
+        "source": "skills/academic-research-suite/ars/experiment-agent/templates/code_experiment_plan.md",
+        "sha256": "31d1bdbc5224dc0d1fa802b064b13de9cf2b7feda39f3a1987915be49be96299"
+      },
+      "references/sources/05/academic-research-suite/NOTICE.txt": {
+        "source": "skills/academic-research-suite/ars/NOTICE.md",
+        "sha256": "4f8eb1306c01b419baeff7f66d96ea3bd46076436406954c7eff21fb2e0003f1"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "academic-research-suite": "skills/academic-research-suite/SKILL.md"
+    },
+    "signals": {
+      "credentials": 1,
+      "commands": 1,
+      "delegation": 1,
+      "external": 1
+    }
+  },
+  "06": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "archive_sha256": "b765243d4a675bd89d8a163c8d902017f6ed724c7b6bdef7995e2a94848e118f",
+    "files": {
+      "references/sources/06/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+      },
+      "references/sources/06/academic-plotting/guide.txt": {
+        "source": "20-ml-paper-writing/academic-plotting/SKILL.md",
+        "sha256": "6613653d8109dcae36596b37d7414d5ae394a18f81543365222286d04485fd83"
+      },
+      "references/sources/06/academic-plotting/data-visualization.txt": {
+        "source": "20-ml-paper-writing/academic-plotting/references/data-visualization.md",
+        "sha256": "680791b96eb8c3d6b065171f67c00ddfcd1b183629590a5df24182295fa2f013"
+      },
+      "references/sources/06/academic-plotting/diagram-generation.txt": {
+        "source": "20-ml-paper-writing/academic-plotting/references/diagram-generation.md",
+        "sha256": "9d5b1bb8a91b4cc04251cc89723784ebb3db176fa674632bc640c57d66a12f59"
+      },
+      "references/sources/06/academic-plotting/style-guide.txt": {
+        "source": "20-ml-paper-writing/academic-plotting/references/style-guide.md",
+        "sha256": "4d470b7bc178583c9f2649c34600d0cda6b78d4243d449afc056b4c1034cef18"
+      },
+      "references/sources/06/ml-training-recipes/guide.txt": {
+        "source": "10-optimization/ml-training-recipes/SKILL.md",
+        "sha256": "1cb661b0d3bac57ffed65075707a9079ac23123a5a597700e85c05e03e166a57"
+      },
+      "references/sources/06/ml-training-recipes/architecture.txt": {
+        "source": "10-optimization/ml-training-recipes/references/architecture.md",
+        "sha256": "ac384a12b750c49ed461ba2a884653ff8b3591e74b89c30af3096f350f301ce8"
+      },
+      "references/sources/06/ml-training-recipes/domain-specific.txt": {
+        "source": "10-optimization/ml-training-recipes/references/domain-specific.md",
+        "sha256": "ca27f6d6b57d3c8ed08f1f047def6dc0891c02b42cbda5f3f96e3580a0508eb8"
+      },
+      "references/sources/06/ml-training-recipes/experiment-loop.txt": {
+        "source": "10-optimization/ml-training-recipes/references/experiment-loop.md",
+        "sha256": "c508e70f173464347a0ec4de36a80541f17b429ceeedbf65aec53ae9afc4f12a"
+      },
+      "references/sources/06/ml-training-recipes/optimizers.txt": {
+        "source": "10-optimization/ml-training-recipes/references/optimizers.md",
+        "sha256": "9f06866c66fb2626b61988c615d822cac6efd10668a825c7b6ce22252d630d90"
+      },
+      "references/sources/06/ml-training-recipes/scaling-and-selection.txt": {
+        "source": "10-optimization/ml-training-recipes/references/scaling-and-selection.md",
+        "sha256": "62eb5df8a9aef21c74f262570cdf21967d7e791d9b363118ed1028ecbc3d9aa2"
+      },
+      "references/sources/06/tensorboard/guide.txt": {
+        "source": "13-mlops/tensorboard/SKILL.md",
+        "sha256": "717c4b05f88bbc888d54cc51fa390ae225d687b3b86fb616e36cc7fc26108020"
+      },
+      "references/sources/06/tensorboard/integrations.txt": {
+        "source": "13-mlops/tensorboard/references/integrations.md",
+        "sha256": "a647d47e9589eb7abbbcb494fc2c8f21c2b8cab1fee3a59e30cab4b81014cd4a"
+      },
+      "references/sources/06/tensorboard/profiling.txt": {
+        "source": "13-mlops/tensorboard/references/profiling.md",
+        "sha256": "1471302d589c00c3bd9d0247008d732e4f446842692b2dc4587ec8278acd33d8"
+      },
+      "references/sources/06/tensorboard/visualization.txt": {
+        "source": "13-mlops/tensorboard/references/visualization.md",
+        "sha256": "0e5ef61808dc0bb1d3820a0695aa86a4af6659f1ba2324204953b84dda6f3815"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "academic-plotting": "20-ml-paper-writing/academic-plotting/SKILL.md",
+      "ml-training-recipes": "10-optimization/ml-training-recipes/SKILL.md",
+      "tensorboard": "13-mlops/tensorboard/SKILL.md"
+    },
+    "signals": {
+      "external": 5,
+      "credentials": 1,
+      "commands": 1
+    }
+  },
+  "07": {
+    "repository": "Master-cai/Research-Paper-Writing-Skills",
+    "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b",
+    "archive_sha256": "4912e8cd5884073cd19922a2f84d9b89981050344a13a568283ca7eb3d2de0ec",
+    "files": {
+      "references/sources/07/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "35c09859b7c68b287e3943850006eea0f792a7ecb144c672146c5bbae0e6c09e"
+      },
+      "references/sources/07/research-paper-writing/guide.txt": {
+        "source": "research-paper-writing/SKILL.md",
+        "sha256": "62ef11c06f2796c74e55ab24908ed31bafebfa0f1b736499d1615ac374cf7f6d"
+      },
+      "references/sources/07/research-paper-writing/abstract.txt": {
+        "source": "research-paper-writing/references/abstract.md",
+        "sha256": "992251e754bdbe6d9e49070cde496f2ca23e78bfce940bd32421a2a70d01e574"
+      },
+      "references/sources/07/research-paper-writing/conclusion.txt": {
+        "source": "research-paper-writing/references/conclusion.md",
+        "sha256": "64de66f24ceb42ff5cefb4498a8bd16f595661bbaa604d9cde6e743b39dab9c6"
+      },
+      "references/sources/07/research-paper-writing/does-my-writing-flow-source.txt": {
+        "source": "research-paper-writing/references/does-my-writing-flow-source.md",
+        "sha256": "49e9d1957f74c4e1daf30ec161c0d328d4187b534d50aab58ee12911eb474ce8"
+      },
+      "references/sources/07/research-paper-writing/experiments.txt": {
+        "source": "research-paper-writing/references/experiments.md",
+        "sha256": "c006493e48996121af46332af8a833b6607508773668ade35b374cb5081a8812"
+      },
+      "references/sources/07/research-paper-writing/introduction.txt": {
+        "source": "research-paper-writing/references/introduction.md",
+        "sha256": "dafee03483388185bf923fafd3bbf8b4988fc9e5672628690653892cc6367cd0"
+      },
+      "references/sources/07/research-paper-writing/method.txt": {
+        "source": "research-paper-writing/references/method.md",
+        "sha256": "a11a743cadd5137bb633c5d031f0d5d179e4092070696206bcd8c92de20df57c"
+      },
+      "references/sources/07/research-paper-writing/paper-review.txt": {
+        "source": "research-paper-writing/references/paper-review.md",
+        "sha256": "74839347431dc8fbd178a7bbb25a5239825f00e50127d8bf67a95c4f2ee7a311"
+      },
+      "references/sources/07/research-paper-writing/related-work.txt": {
+        "source": "research-paper-writing/references/related-work.md",
+        "sha256": "2b37fce3ae4ea604492689215e835d45f85cc39ed74e6f6132b2723bbe506e0d"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "research-paper-writing": "research-paper-writing/SKILL.md"
+    },
+    "signals": {}
+  },
+  "11": {
+    "repository": "mikubaka88/CCFA-Skills",
+    "commit": "1789695887b62e2a04226e26ff5e127ec6212625",
+    "archive_sha256": "792b627aa9756aa9a6a17a00bc4ed6a53fa83e45eefe4a768b7d7556b3f06485",
+    "files": {
+      "references/sources/11/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "1ac138d752fc345d61c5790df57caed3487e4d66d59879d6bd60272765d087d2"
+      },
+      "references/sources/11/ccf-idea-reviewer/guide.txt": {
+        "source": "ccf-idea-reviewer/SKILL.md",
+        "sha256": "8a5c966468196181bd80192fbad08aa6ebd6dcb28234e1e3603c6ae0fe78395f"
+      },
+      "references/sources/11/ccf-idea-reviewer/calibration.txt": {
+        "source": "ccf-idea-reviewer/references/calibration.md",
+        "sha256": "011326dea0ffaca1b51789607ee80d7645c92b1dc17baa48ea32afa5a6d6df29"
+      },
+      "references/sources/11/ccf-idea-reviewer/expert-panel.txt": {
+        "source": "ccf-idea-reviewer/references/expert-panel.md",
+        "sha256": "641f2359a3d6749a2dea6a0a70bf17f3d9501d7666fd68ba08416c4b66ab0581"
+      },
+      "references/sources/11/ccf-idea-reviewer/rubric.txt": {
+        "source": "ccf-idea-reviewer/references/rubric.md",
+        "sha256": "fd1790aed67c5057e0e0fbc085e22694f83620922392ce2d1652fcb5bd1ad5e6"
+      },
+      "references/sources/11/ccf-idea-reviewer/source-notes.txt": {
+        "source": "ccf-idea-reviewer/references/source-notes.md",
+        "sha256": "b4be20f07d0c034c603d0c3636aeac3e35605cf9a6d0898c738f25e5ab0074d3"
+      },
+      "references/sources/11/ccf-idea-reviewer/strict-idea-review.txt": {
+        "source": "ccf-idea-reviewer/references/strict-idea-review.md",
+        "sha256": "589c424d8a5fa708b101af667ed61c9f71812a32647aa4d76991c103775fe77f"
+      },
+      "references/sources/11/ccf-integrity-auditor/guide.txt": {
+        "source": "ccf-integrity-auditor/SKILL.md",
+        "sha256": "3c335b5c1a677387c643ab6b710a5e6651822948d4c80438e1c0561250d0b478"
+      },
+      "references/sources/11/ccf-paper-reviewer/guide.txt": {
+        "source": "ccf-paper-reviewer/SKILL.md",
+        "sha256": "bc8bfe67ebe466734e5a962791f4f6ecc1e34fee722454d55c14518f756a583b"
+      },
+      "references/sources/11/ccf-paper-reviewer/calibration-and-rank.txt": {
+        "source": "ccf-paper-reviewer/references/calibration-and-rank.md",
+        "sha256": "f012e1d26abe1f65530161eda1275d7d9f42a27a674b10512a1d55b4fb658523"
+      },
+      "references/sources/11/ccf-paper-reviewer/desk-checks.txt": {
+        "source": "ccf-paper-reviewer/references/desk-checks.md",
+        "sha256": "fbb007d41cf3e2d008c66f954c1378e76ae214f08f5a1729d18fc1a5baf50a65"
+      },
+      "references/sources/11/ccf-paper-reviewer/fixed-output-format.txt": {
+        "source": "ccf-paper-reviewer/references/fixed-output-format.md",
+        "sha256": "d2be1a59fee9d812ef2bcc65ae568131b09e7cafbfd09d9c372beb5ed9bf848f"
+      },
+      "references/sources/11/ccf-paper-reviewer/plain-expert-review.txt": {
+        "source": "ccf-paper-reviewer/references/plain-expert-review.md",
+        "sha256": "6937281db45612a63b6dbf0dd0368586a08243b5553d053d92171b106adb6e9e"
+      },
+      "references/sources/11/ccf-paper-reviewer/review-workflow.txt": {
+        "source": "ccf-paper-reviewer/references/review-workflow.md",
+        "sha256": "44ab85b117fae9b966332c2c91ea12ae620c333cf573a14d3fcae5f23f915806"
+      },
+      "references/sources/11/ccf-paper-reviewer/reviewer-panel.txt": {
+        "source": "ccf-paper-reviewer/references/reviewer-panel.md",
+        "sha256": "83a524feed8effbd5f5da10d8d859f01149514a7c29a68d95afd1c41911318d6"
+      },
+      "references/sources/11/ccf-paper-reviewer/source-notes.txt": {
+        "source": "ccf-paper-reviewer/references/source-notes.md",
+        "sha256": "d1586a88c646f5956911bfaa7d7454a00344721a001823580aa758c94e88ddb9"
+      },
+      "references/sources/11/ccf-paper-reviewer/universal-review-rubric.txt": {
+        "source": "ccf-paper-reviewer/references/universal-review-rubric.md",
+        "sha256": "94f5f892e4f5efc164e0970328b397ca4b1a65bd82ec547c9277fe5361e36c28"
+      },
+      "references/sources/11/ccf-paper-reviewer/venue-review-styles.txt": {
+        "source": "ccf-paper-reviewer/references/venue-review-styles.md",
+        "sha256": "d32865b9f59443563825c84318cf21fbee73f50c33e53e291e55d1e5314fecf2"
+      },
+      "references/sources/11/ccf-paper-reviewer/version-comparison.txt": {
+        "source": "ccf-paper-reviewer/references/version-comparison.md",
+        "sha256": "a15a37c46eb36608ca4758a2342683f065d5aea5c8e84b74abc00cd4a424e049"
+      },
+      "references/sources/11/ccf-rebuttal-writer/guide.txt": {
+        "source": "ccf-rebuttal-writer/SKILL.md",
+        "sha256": "5f528eb8a8fc44c6b5e06191b3c44cb8527f4634f6ba12d5348544d702877dd8"
+      },
+      "references/sources/11/ccf-rebuttal-writer/response-checklists.txt": {
+        "source": "ccf-rebuttal-writer/references/response-checklists.md",
+        "sha256": "f01df1c6f33e56f504a2db5d6b8835be37f223677866c369ecf47b27cf880d32"
+      },
+      "references/sources/11/ccf-rebuttal-writer/response-strategy.txt": {
+        "source": "ccf-rebuttal-writer/references/response-strategy.md",
+        "sha256": "cb293a7fd80e17dbb5fd8fc49b3e7a4db98c2e901a1ab857a3fd6b0a7439a7bc"
+      },
+      "references/sources/11/ccf-rebuttal-writer/revision-ledger.txt": {
+        "source": "ccf-rebuttal-writer/references/revision-ledger.md",
+        "sha256": "2464a35c56eac3ebac7a6433527e3e365a7a107365282701cda6be1ebf83bb83"
+      },
+      "references/sources/11/ccf-rebuttal-writer/tex-templates.txt": {
+        "source": "ccf-rebuttal-writer/references/tex-templates.md",
+        "sha256": "9fcbcae6755f913b2aa68a47ff7dbe574b378571231bd83411b857b64e1fccaf"
+      }
+    },
+    "license": "LICENSE",
+    "entries": {
+      "ccf-idea-reviewer": "ccf-idea-reviewer/SKILL.md",
+      "ccf-integrity-auditor": "ccf-integrity-auditor/SKILL.md",
+      "ccf-paper-reviewer": "ccf-paper-reviewer/SKILL.md",
+      "ccf-rebuttal-writer": "ccf-rebuttal-writer/SKILL.md"
+    },
+    "signals": {
+      "commands": 2
+    }
+  }
+}
